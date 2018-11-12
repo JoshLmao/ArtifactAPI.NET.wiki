@@ -1,5 +1,7 @@
 The Deck Viewer shows how you can decode an Artifact deck and extract all the relevant information for all the cards
 
+![](https://github.com/JoshLmao/ArtifactAPI.NET/blob/master/repo_assets/exampleProject_preview.png)
+
 ### How it works
 
 To start, all is needed is a deck code. If you don't have one, check below for an example one. Then, the code does the following:-
