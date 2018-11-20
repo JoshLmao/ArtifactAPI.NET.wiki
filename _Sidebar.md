@@ -1,5 +1,0 @@
-- [Home](Home)
-- [ArtifactClient](Artifact-Client)
-- [Examples](ArtifactAPI-Example)
-    - [Deck Viewer](Deck-Viewer)
-    - [Deck Builder](Deck-Builder)
