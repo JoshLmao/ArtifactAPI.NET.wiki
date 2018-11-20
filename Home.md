@@ -1,3 +1,3 @@
 Welcome to the ArtifactAPI.NET wiki!
 
-I'll come back and fill this in once i'm nearing a release
+Check out [joshlmao.gitlab.com/ArtifactAPI.NET](joshlmao.gitlab.com/ArtifactAPI.NET) for the full Wiki
